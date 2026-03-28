@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Создать статью</title>
+    {% load static %}
+    <link rel="stylesheet" href="{% static 'css/article.css' %}">
+</head>
+<body>
+    <div class="header">
+        <img src="{% static 'img/dpb-logo.png' %}" alt="logo"/>
+    </div>
+    <div class="content">
+        <h1>Написать статью</h1>
+        <form method="POST">
+            {% csrf_token %}
+            <input type="text" name="title" placeholder="Название статьи"
+                   value="{{ form.title|default:'' }}">
+            <textarea name="text" placeholder="Текст статьи">{{ form.text|default:'' }}</textarea>
+            <input type="submit" value="Сохранить">
+        </form>
+        {% if errors %}
+            {% for key, msg in errors.items %}
+                <p class="error">{{ msg }}</p>
+            {% endfor %}
+        {% endif %}
+    </div>
+</body>
+</html>

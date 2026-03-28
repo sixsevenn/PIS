@@ -1,0 +1,364 @@
+/* Общие стили для всех страниц */
+body {
+    background: #1abc9c;
+    font-family: Tahoma, Arial, sans-serif;
+    color: #ffffff;
+    margin: 0;
+    padding: 0;
+}
+
+/* Стили для логотипа (выравнивание по центру) */
+.header img {
+    display: block;
+    width: 318px;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+/* Стили для контента страницы архива (список всех статей) */
+.archive {
+    width: 960px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* Стили для блока одной статьи на странице архива */
+.one-post {
+    margin-bottom: 40px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+/* Стили для заголовка статьи */
+.post-title {
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+/* Стили для ссылки заголовка (убираем синий цвет) */
+.post-title a {
+    color: #ffffff;
+    text-decoration: none;
+}
+
+.post-title a:hover {
+    text-decoration: underline;
+}
+
+/* Блок с информацией об авторе и дате */
+.article-info {
+    margin-bottom: 15px;
+    overflow: hidden;
+}
+
+/* Автор статьи (слева) */
+.article-author {
+    width: 50%;
+    float: left;
+    font-weight: bold;
+}
+
+/* Дата создания статьи (справа) */
+.article-created-date {
+    text-align: right;
+    font-style: italic;
+    opacity: 0.8;
+}
+
+/* Текст статьи на странице архива (краткое содержание) */
+.article-text {
+    line-height: 1.5;
+    margin-top: 10px;
+}
+
+
+/* Стили для страницы отдельной статьи */
+
+/* Контент страницы отдельной статьи */
+.article-content {
+    width: 960px;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 30px;
+}
+
+/* Стили для ссылки "Все статьи" */
+.all-articles-link {
+    display: inline-block;
+    margin-bottom: 30px;
+    color: #ffffff;
+    text-decoration: none;
+    background: rgba(0, 0, 0, 0.2);
+    padding: 8px 15px;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+.all-articles-link:hover {
+    background: rgba(0, 0, 0, 0.3);
+    text-decoration: none;
+}
+
+/* Заголовок статьи на отдельной странице */
+.article .post-title {
+    font-size: 32px;
+    margin-top: 0;
+    margin-bottom: 20px;
+    border-left: 4px solid #ffffff;
+    padding-left: 15px;
+}
+
+/* Полный текст статьи на отдельной странице */
+.article .article-text {
+    font-size: 16px;
+    line-height: 1.6;
+    margin-top: 20px;
+    white-space: pre-line;
+}
+
+/* Стили для информации о статье на отдельной странице */
+.article .article-info {
+    background: rgba(0, 0, 0, 0.1);
+    padding: 10px 15px;
+    border-radius: 5px;
+    margin-bottom: 20px;
+}
+
+.article .article-author {
+    font-weight: bold;
+}
+
+.article .article-created-date {
+    font-style: italic;
+}
+
+/* ============================================ */
+/* Стили для страницы создания статьи */
+/* ============================================ */
+
+/* Контент страницы создания статьи */
+.content {
+    width: 960px;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 30px;
+}
+
+/* Заголовок страницы */
+.content h1 {
+    font-size: 28px;
+    margin-bottom: 30px;
+    border-left: 4px solid #ffffff;
+    padding-left: 15px;
+}
+
+/* Стили для формы */
+form {
+    background: rgba(0, 0, 0, 0.1);
+    padding: 25px;
+    border-radius: 8px;
+}
+
+/* Поля ввода */
+form input[type="text"],
+form textarea {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 20px;
+    border: none;
+    border-radius: 5px;
+    font-family: Tahoma, Arial, sans-serif;
+    font-size: 16px;
+    box-sizing: border-box;
+}
+
+form input[type="text"] {
+    height: 45px;
+}
+
+form textarea {
+    min-height: 300px;
+    resize: vertical;
+}
+
+/* Кнопка сохранения */
+form input[type="submit"] {
+    background: #ffffff;
+    color: #1abc9c;
+    border: none;
+    padding: 12px 30px;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+form input[type="submit"]:hover {
+    background: rgba(255, 255, 255, 0.9);
+    transform: scale(1.02);
+}
+
+/* Стили для сообщений об ошибках */
+.error {
+    color: #ffcc00;
+    background: rgba(0, 0, 0, 0.3);
+    padding: 10px 15px;
+    border-radius: 5px;
+    margin-top: 15px;
+    margin-bottom: 10px;
+    list-style: none;
+}
+
+/* Стили для ссылки "Написать статью" на главной странице */
+.create-link {
+    text-align: center;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+.create-link a {
+    display: inline-block;
+    background: #ffffff;
+    color: #1abc9c;
+    padding: 10px 25px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+
+.create-link a:hover {
+    background: rgba(255, 255, 255, 0.9);
+    transform: scale(1.05);
+}
+
+/* ============================================ */
+/* Стили для страниц авторизации и регистрации */
+/* ============================================ */
+
+/* Контейнер формы авторизации/регистрации */
+.auth-form {
+    width: 400px;
+    margin: 50px auto;
+    background: rgba(0, 0, 0, 0.1);
+    padding: 30px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.auth-form h1 {
+    font-size: 24px;
+    margin-bottom: 25px;
+    border-left: none;
+    padding-left: 0;
+}
+
+/* Поля ввода в формах авторизации/регистрации */
+.auth-form input[type="text"],
+.auth-form input[type="email"],
+.auth-form input[type="password"] {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border: none;
+    border-radius: 5px;
+    font-family: Tahoma, Arial, sans-serif;
+    font-size: 16px;
+    box-sizing: border-box;
+}
+
+/* Кнопка отправки формы */
+.auth-form input[type="submit"] {
+    background: #ffffff;
+    color: #1abc9c;
+    border: none;
+    padding: 12px 30px;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    width: 100%;
+    margin-top: 10px;
+}
+
+.auth-form input[type="submit"]:hover {
+    background: rgba(255, 255, 255, 0.9);
+    transform: scale(1.02);
+}
+
+/* Ссылка на регистрацию на странице входа */
+.auth-form a {
+    color: #ffffff;
+    text-decoration: underline;
+}
+
+.auth-form a:hover {
+    text-decoration: none;
+}
+
+/* Сообщения об ошибках */
+.auth-form .error {
+    color: #ffcc00;
+    background: rgba(0, 0, 0, 0.3);
+    padding: 10px;
+    border-radius: 5px;
+    margin-top: 15px;
+    margin-bottom: 0;
+}
+
+/* ============================================ */
+/* Стили для шапки сайта с ссылками на регистрацию/вход */
+/* ============================================ */
+
+/* Контейнер для ссылок в шапке */
+.header {
+    position: relative;
+}
+
+/* Ссылки в правом верхнем углу */
+.auth-links {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+}
+
+.auth-links a {
+    background: rgba(0, 0, 0, 0.2);
+    color: #ffffff;
+    text-decoration: none;
+    padding: 8px 15px;
+    border-radius: 5px;
+    font-size: 14px;
+    margin-left: 10px;
+    transition: all 0.3s ease;
+}
+
+.auth-links a:hover {
+    background: rgba(0, 0, 0, 0.3);
+}
+
+/* Стиль для имени авторизованного пользователя */
+.user-greeting {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    background: rgba(0, 0, 0, 0.2);
+    padding: 8px 15px;
+    border-radius: 5px;
+    font-size: 12px;
+}
+
+.user-greeting a {
+    color: #ffffff;
+    text-decoration: none;
+    margin-left: 100px;
+}
+
+.user-greeting a:hover {
+    text-decoration: underline;
+}
+

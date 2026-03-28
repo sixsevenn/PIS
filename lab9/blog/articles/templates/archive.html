@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Архив всех статей</title>
+    {% load static %}
+    <link rel="stylesheet" href="{% static 'css/article.css' %}">
+</head>
+<body class="archive">
+
+    <!-- шапка -->
+    <div class="header-parallax">
+        <div class="header-inner">
+            <img class="logo" src="{% static 'img/dpb-logo.png' %}" alt="logo"/>
+
+            <div class="header-text-area">
+                <p class="service-title">Коллективный блог</p>
+                <div class="header-auth-links">
+                    <a href="{% url 'register_view' %}" class="register-link">Регистрация</a>
+                    <a href="{% url 'login_view' %}" class="register-link">Вход</a>
+                </div>
+            </div>
+
+            <div class="icons-for-parallax">
+                <img class="icon-for-parallax-first"
+                     src="{% static 'img/article-icon-for-parallax.png' %}">
+                <img class="icon-for-parallax-second"
+                     src="{% static 'img/article-icon-for-parallax.png' %}">
+                <img class="icon-for-parallax-third"
+                     src="{% static 'img/article-icon-for-parallax.png' %}">
+            </div>
+        </div>
+    </div>
+
+    <!-- основной контент -->
+    <div class="main-content">
+        <div class="top-bar">
+            <div class="auth-links">
+                {% if user.is_authenticated %}
+                    <span class="user-greeting">
+                        Привет, {{ user.username }}
+                        <a href="{% url 'logout_view' %}">Выйти</a>
+                    </span>
+                {% endif %}
+            </div>
+            <div class="create-link">
+                <a href="{% url 'create_post' %}">Написать статью</a>
+            </div>
+        </div>
+
+        {% for post in posts %}
+        <div class="one-post">
+            <h2 class="post-title">
+                <a href="{% url 'get_article' article_id=post.id %}">{{ post.title }}</a>
+            </h2>
+            <button class="fold-button">свернуть</button>
+            <div class="article-info">
+                <div class="article-author">{{ post.author.username }}</div>
+                <div class="article-created-date">{{ post.created_date }}</div>
+            </div>
+            <p class="article-text">{{ post.get_excerpt }}</p>
+            <div class="one-post-shadow"></div>
+        </div>
+        {% endfor %}
+    </div>
+
+<script src="{% static 'js/jquery_371.js' %}"></script>
+<script src="{% static 'js/helloworld.js' %}"></script>
+<script src="{% static 'js/fold-post.js' %}"></script>
+<script src="{% static 'js/highlight-post.js' %}"></script>
+<script src="{% static 'js/parallax.js' %}"></script>
+</body>
+</html>
